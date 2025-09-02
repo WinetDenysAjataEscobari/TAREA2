@@ -1,0 +1,65 @@
+.padre{
+    background-color: yellow;
+    padding: 10px;
+    display: flex;
+    flex-direction: row; 
+    flex-wrap: wrap-; 
+    justify-content: center; 
+    align-items: center; 
+    gap: 10px;
+    /*justify-content: center;
+    justify-content: space end, space-between, space-around;
+    justify-content: and
+    flex-direction: row;*/
+}
+.padre .caja{
+    background-color: greenyellow;
+    margin: 5px;
+    border: 4px;
+    border-style: solid;
+    border-color: black;
+    color: rgb(187, 9, 172);
+    font-size: 25px;
+    width: 200px;
+    width: 200px; 
+    height: 150px;
+}
+*{margin: 10px;}
+.padre-grid{
+    background-color: rgb(38, 241, 248);
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; 
+    grid-template-rows: 1fr 4fr 1fr 1fr; 
+}
+.padre-grid .a{
+    background-color: rgb(236, 222, 18);
+    grid-column: 1/4;
+    grid-row: 1/2;
+}
+.padre-grid .b{
+    background-color: palevioletred;
+    grid-column: 1/1;
+    grid-row: 2/3 ;
+}
+.padre-grid .c{
+    background-color: rgb(5, 2, 204);
+    grid-row: 2/3 ;
+}
+.padre-grid .d{
+    background-color: rgb(253, 0, 0);
+    grid-column: 4/3;
+    grid-row: 2/3;
+}
+.padre-grid .e{
+    background-color: rgb(253, 0, 0);
+    grid-column: 1/4;
+    grid-row: 3/3;
+    justify-content: center;
+}
+.padre .caja img {
+    width: 90%;     
+    height: 90%;    
+    object-fit: cover; 
+    border-radius: 0;
+}
